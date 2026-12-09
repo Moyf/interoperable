@@ -4,11 +4,13 @@
 - [Anisota](https://anisota.net/): atproto
 - [any](https://any.org/): any-sync
 - [Bind](https://bind.0data.app/): remotestorage, git
+- [Calculus](https://calculus.build/): .calculus, .json, .ifc, .saf, mcp
 - [Caldera](https://calderacanvas.com/): .md, .mmd
 - [Cecil](https://cecil.app/): .md, .yaml
 - [Copilot for Obsidian](https://www.obsidiancopilot.com/): .md, acp
 - [Desk](https://desk.ouroboros.bot/): .md, .yaml, .base, git, mcp
 - [Doto](https://github.com/trevortomesh/doto): .doto
+- [Eigenheim](https://eigenheim.dev/): .md, .yaml
 - [EmptyOS](https://emptyos.com/): .html, .sqlite, git, mcp
 - [GitKB](https://gitkb.com/): .md, .yaml, mcp
 - [GitSync.md](https://gitsync.md/): .md, git
@@ -18,9 +20,12 @@
 - [Jo](https://tryjo.app/): .json
 - [JSON Canvas](https://jsoncanvas.org/): .canvas
 - [koru.do](https://koru.do/): .md, .textbundle, mcp
+- [Lichen](https://lichen.wiki/): .md, atproto
+- [Linea](https://lineadraw.com/): .linea, .json, .ts, .dxf, mcp
 - [Mains](https://mains.dev/): .sqlite, git
 - [MarkdownPoint](https://markdownpoint.com/): .md, .mdpoint
 - [Massive Wiki](https://massive.wiki/): .md, .yaml, git
+- [Maurice](https://www.chezmaurice.eu/): .md, .yaml, git, mcp
 - [MAW](https://moyf.github.io/moys-asr-workflow/): .mosp, .json
 - [mdbase](https://mdbase.dev/): .md, .yaml, .base
 - [MeetingWords](https://meetingwords.org/): .md, .sqlite
@@ -42,6 +47,7 @@
 - [Pompom](https://withpompom.com/): .md, .yaml, git
 - [Relay](https://relay.md/): .md
 - [renCal](https://rencal.org/): .ics
+- [SageOx](https://sageox.ai/): .md, .json, .jsonl, .vtt, git, mcp
 - [SilverBullet](https://silverbullet.md/): .md
 - [solstone](https://solstone.app/): .md, .json, .jsonl, .flac, .m4a, .mp4, .webm, mcp
 - [specgit](https://specgit.com/): .md, .canvas, .base, git
